@@ -18,8 +18,8 @@ Evidence keys (`EV.*`) are defined in `detection-playbook.md`. IDs are stable �
 - fix: generators/custom-product-pages → /apple:experiment
 
 #### P5.3 Creative Assets: Product Page Header + Search Results visuals
-- detect: HYBRID — Asset Library state isn't exposed via the current MCP tools, so MANUAL ("header/search creative assets submitted in the Asset Library?") with `EV.meta`/`EV.ppo` as partial signals
-- rule: ✅ header + search visuals live (pre-approved in the Asset Library, refreshed with campaigns) · 🟠 assets prepared but not submitted · 🔴 still default screenshots everywhere (surfaces render on iOS 27/iPadOS 27)
+- detect: MCP — `EV.creative` (`get_creative_assets`): header and search-results placements per locale with review state. Fallback when the tool is unavailable: MANUAL ("header/search creative assets submitted in the Asset Library?")
+- rule: ✅ `EV.creative.status == set` (header + search placed and approved in every locale; refresh with campaigns) · 🟠 `partial` (only one of the two, only some locales, or placed but not yet approved) · 🔴 `none`, still default screenshots everywhere (surfaces render on iOS 27/iPadOS 27)
 - new-app: plan — design header/search assets alongside the screenshot set
 - note: creative assets fall under Guideline 2.3.14: no specific or discounted pricing, no unverifiable product claims, no misleading references to other apps, appropriate for all audiences. "Refreshed with campaigns" means seasonal or feature campaigns, never sale or price-drop copy.
 - fix: app-store/screenshot-planner (Creative Assets section) → /apple:screenshots
