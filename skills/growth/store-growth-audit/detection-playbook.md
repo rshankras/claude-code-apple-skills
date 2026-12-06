@@ -7,7 +7,7 @@ interleave gathering with scoring; never ask MANUAL questions one at a time.
 Phase-scoped runs (SKILL.md → Scoped Runs) execute only the table rows whose "Feeds items"
 column intersects the scope — same three-pass order, smaller batches.
 
-## Pass 1 — MCP evidence batch (read-only, ~14 calls)
+## Pass 1 — MCP evidence batch (read-only, ~15 calls)
 
 One call per row; each populates an evidence key consumed by the listed items.
 
@@ -24,6 +24,7 @@ One call per row; each populates an evidence key consumed by the listed items.
 | `list_app_events` | `EV.events` (events, badges, dates, metadata) | P1.5 P5.4 |
 | `list_experiments` | `EV.ppo` (PPO experiments + states + dates) | P2.1 P5.1 P9.4 |
 | `list_custom_pages` | `EV.cpp` (custom product pages) | P5.2 P7.1 |
+| `get_creative_assets` | `EV.creative` (product page header + search results placements per locale, review state; status set/partial/none). Newer tool: if the MCP lacks it, P5.3 falls back to its MANUAL question | P5.3 |
 | `get_analytics_report` | `EV.analytics` (impressions, page views, CVR, retention, sources) | P0.3 P3.4 baseline snapshot |
 | `get_sales_report` | `EV.sales` (units/proceeds, by territory) | P3.4 baseline snapshot |
 | `list_reviews` | `EV.reviews` (recent reviews, stars, developer-response present?) | P4.2 |
