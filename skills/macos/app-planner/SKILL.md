@@ -1,5 +1,5 @@
 ---
-name: app-planner
+name: macos-app-planner
 description: Plans new macOS apps or analyzes existing projects. Creates comprehensive planning documents covering architecture, features, UI/UX, and tech stack. Use when planning a new macOS app or auditing an existing one.
 allowed-tools: [Read, Write, Glob, Grep, AskUserQuestion]
 last_verified: 2026-07-16
@@ -30,8 +30,8 @@ Create comprehensive planning documents for new macOS apps or analyze existing p
 
 ## Module References
 
-1. **New App Planning**: `skills/app-planner/new-app-planning.md`
-2. **Existing App Analysis**: `skills/app-planner/existing-app-analysis.md`
+1. **New App Planning**: `new-app-planning.md`
+2. **Existing App Analysis**: `existing-app-analysis.md`
 
 ## Approach
 

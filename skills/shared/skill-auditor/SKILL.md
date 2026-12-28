@@ -28,7 +28,7 @@ Resolve the invocation argument in this order:
 
 1. **No argument** → audit all of `skills/**/SKILL.md`
 2. **Category path** (e.g., `generators/`, `ios/`) → audit `skills/<arg>/**/SKILL.md`
-3. **Single file path** (e.g., `skills/liquid-glass/SKILL.md`) → audit one file
+3. **Single file path** (e.g., `skills/design/liquid-glass/SKILL.md`) → audit one file
 4. **Fuzzy match** → if arg doesn't resolve, try `skills/<arg>/SKILL.md`; fall back to asking the user
 
 ## Process
@@ -162,7 +162,7 @@ Scope: <all | category | single file>
 
 ## 🟠 High Findings
 ### H-01 · Missing `allowed-tools` field
-- `skills/liquid-glass/SKILL.md:1-4` (leaf) — **Fix:** Add `allowed-tools: [Read, Glob, Grep]`.
+- `skills/design/liquid-glass/SKILL.md:1-4` (leaf) — **Fix:** Add `allowed-tools: [Read, Glob, Grep]`.
 - `skills/macos/macos-tahoe-apis/SKILL.md:1-4` (leaf) — **Fix:** Same.
 
 ### H-02 · Broken supporting-file reference
@@ -257,7 +257,7 @@ The 2026-04 batch of files using `## When to Use` as their activation heading ha
 
 1. **Full-repo run** — invoke with no arg. Counts must fall within tolerance above.
 2. **Scoped run** — invoke with `generators/`. Only `skills/generators/**` paths appear.
-3. **Single-file run** — invoke with `skills/liquid-glass/SKILL.md`. Report has exactly one H-01 finding.
+3. **Single-file run** — invoke with `skills/design/liquid-glass/SKILL.md`. Report has exactly one H-01 finding.
 4. **Idempotence** — re-run immediately. Report body is byte-identical; only the date in the H1 may differ.
 5. **Drift heuristic sanity** — spot-check 5 M-02 hits and 5 suppressed legacy mentions. If any legacy mention is mis-flagged, extend the suppression keyword list and re-run.
 

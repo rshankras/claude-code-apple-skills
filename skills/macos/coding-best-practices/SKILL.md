@@ -1,5 +1,5 @@
 ---
-name: coding-best-practices
+name: macos-coding-best-practices
 description: Reviews macOS Swift 6+ code for modern idioms, SOLID principles, SwiftData patterns, and concurrency best practices. Use when reviewing macOS code quality or asking about best practices.
 allowed-tools: [Read, Glob, Grep]
 last_verified: 2026-07-16
@@ -105,27 +105,27 @@ The Mac-specific defaults to expect during review — flag hand-rolled equivalen
 
 Load these modules as needed during review:
 
-1. **Swift Language**: `skills/coding-best-practices/swift-language.md`
+1. **Swift Language**: `swift-language.md`
    - Modern Swift 6+ features
    - Value vs reference types
    - Protocol-oriented programming
 
-2. **Architecture Principles**: `skills/coding-best-practices/architecture-principles.md`
+2. **Architecture Principles**: `architecture-principles.md`
    - SOLID principles with examples
    - DRY principle
    - Clean Architecture patterns
 
-3. **Data Persistence**: `skills/coding-best-practices/data-persistence.md`
+3. **Data Persistence**: `data-persistence.md`
    - SwiftData best practices
    - Core Data (when needed)
    - Migration strategies
 
-4. **Code Organization**: `skills/coding-best-practices/code-organization.md`
+4. **Code Organization**: `code-organization.md`
    - Modular architecture
    - Feature vs layer organization
    - Package structure
 
-5. **Modern Concurrency**: `skills/coding-best-practices/modern-concurrency.md`
+5. **Modern Concurrency**: `modern-concurrency.md`
    - Async/await patterns
    - Actors and isolation
    - Structured concurrency

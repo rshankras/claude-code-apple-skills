@@ -109,8 +109,8 @@ This exposes the 23 category skills plus every individual sub-skill. Known limit
 - **The App Store Connect helper.** `iap-finalizer` and `privacy-publish` run
   `skills/_shared/asc-api/asc.py`, which the installer doesn't copy. Clone the repo and point
   `ASC` at the clone's copy.
-- **Duplicate names.** `app-planner` and `coding-best-practices` exist for both iOS and macOS. The
-  installer keeps the iOS versions.
+- **iOS and macOS pairs.** `app-planner` and `coding-best-practices` exist for both platforms. The
+  macOS versions are named `macos-app-planner` and `macos-coding-best-practices`, so both install.
 
 ### Pinning and rollback
 
