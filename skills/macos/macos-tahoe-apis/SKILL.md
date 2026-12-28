@@ -33,11 +33,11 @@ Guide developers in using macOS 26 (Tahoe) specific features and APIs effectivel
 
 ## Module References
 
-1. **Tahoe Features**: `skills/macos-tahoe-apis/tahoe-features.md`
-2. **Apple Intelligence**: `skills/macos-tahoe-apis/apple-intelligence.md`
-3. **MLX Framework**: `skills/macos-tahoe-apis/mlx-framework.md`
-4. **Continuity**: `skills/macos-tahoe-apis/continuity.md`
-5. **Xcode 16**: `skills/macos-tahoe-apis/xcode16.md`
+1. **Tahoe Features**: `tahoe-features.md`
+2. **Apple Intelligence**: `apple-intelligence.md`
+3. **MLX Framework**: `mlx-framework.md`
+4. **Continuity**: `continuity.md`
+5. **Xcode 16**: `xcode16.md`
 
 ## Review Approach
 
