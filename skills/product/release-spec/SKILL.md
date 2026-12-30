@@ -206,7 +206,7 @@ Example: productivity,task,manager,organize,notes,planner,calendar,todo,reminder
 - No spaces (use commas only)
 - Don't repeat app name (automatically indexed)
 - Don't use competitor names
-- Use both singular and plural if room
+- Don't include both singular and plural (Apple counts them as duplicates)
 
 ### 1.4 Support Information
 
