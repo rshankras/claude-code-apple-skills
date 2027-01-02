@@ -81,13 +81,24 @@ Track in your ASO tool:
 - [ ] Did existing rankings stay stable?
 
 **Baseline Tracking Template:**
+
+| Exact phrase | Storefront / language | App ID | Position / depth | Observed at (UTC) | Source |
+|-------------|-----------------------|--------|------------------|-------------------|--------|
+| habit tracker | GB / en | 6443918070 | 2 / 250 | 2027-01-01T00:07:41Z | App Store native search |
+
+Reuse a matching observation from the developer's tracker. If the tracker
+has no baseline for that market, an optional public lookup is the ASODock
+archive. With approval to send the public app ID and storefront, run:
+
+```bash
+curl -fsS --max-time 15   'https://asodock.com/api/v1/public/native-keywords?country=GB&appId=6443918070'
 ```
-Date: ___________
-Daily downloads: ___
-Keyword 1: ___ rank #___
-Keyword 2: ___ rank #___
-Keyword 3: ___ rank #___
-```
+
+In the example, the row for `habit tracker` was observed at position 2
+within 250 results. Report the timestamp from the current response. Check
+country, language and exact phrase before comparing readings. A phrase
+missing from the returned archive sample has an unknown position. Keep
+popularity and daily downloads as separate metrics.
 
 ### Phase 3: Careful Optimization (Week 5-6)
 
